@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143c2e">
+  <meta name="description" content="One connected place for produce, farm equipment, irrigation, crop prices, crop health, logistics, recycling and farm supplies.">
+  <title>Agri Connect | Farming, connected</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Agri Connect home">
+        <span class="brand-mark">✳</span>
+        <span class="brand-word">agri<span>connect</span><small>GROW TOGETHER</small></span>
+      </a>
+      <div class="side-label">YOUR SPACE</div>
+      <nav class="side-nav" id="sideNav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-emoji">⌂</span><span>Home overview</span></button>
+        <div class="nav-divider">AGRICULTURE SERVICES</div>
+        <button class="nav-item" data-page="produce"><span class="nav-emoji">◈</span><span>Direct produce sales</span><i>01</i></button>
+        <button class="nav-item" data-page="equipment"><span class="nav-emoji">▣</span><span>Equipment rental</span><i>02</i></button>
+        <button class="nav-item" data-page="irrigation"><span class="nav-emoji">◌</span><span>Smart irrigation</span><i>03</i></button>
+        <button class="nav-item" data-page="prices"><span class="nav-emoji">↗</span><span>Crop price insights</span><i>04</i></button>
+        <button class="nav-item" data-page="health"><span class="nav-emoji">✿</span><span>Crop health guide</span><i>05</i></button>
+        <button class="nav-item" data-page="logistics"><span class="nav-emoji">⇢</span><span>Storage & transport</span><i>06</i></button>
+        <button class="nav-item" data-page="waste"><span class="nav-emoji">♻</span><span>Waste to value</span><i>07</i></button>
+        <button class="nav-item" data-page="inputs"><span class="nav-emoji">▤</span><span>Farm marketplace</span><i>08</i></button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="side-help">
+        <div class="help-spark">✳</div>
+        <b>Good things grow together.</b>
+        <p>One platform for your farm’s everyday needs.</p>
+        <button data-page="produce">Explore services <span>↗</span></button>
+      </div>
+      <div class="side-status"><span></span><label id="dbStatus">Starting app…</label><em>v2.0</em></div>
+    </aside>
+
+    <section class="main-shell">
+      <header class="topbar">
+        <div class="topbar-start">
+          <button class="mobile-menu icon-button" id="menuToggle" aria-label="Open navigation">☰</button>
+          <div class="crumb"><span>Agri Connect</span><b>/</b><strong id="crumbText">Home overview</strong></div>
+        </div>
+        <div class="topbar-end">
+          <label class="top-search"><span>⌕</span><input type="search" id="globalSearch" placeholder="Find a service or item…" aria-label="Search"><kbd>Ctrl K</kbd></label>
+          <button class="icon-button bell" id="notifyBtn" aria-label="Notifications">♧<i></i></button>
+          <div class="profile-pill"><span class="avatar">AF</span><span><b>Agri Farmer</b><small>Community member</small></span><span class="profile-chevron">⌄</span></div>
+        </div>
+      </header>
+
+      <main class="content" id="pageContent"></main>
+      <footer class="footer"><span>© 2026 Agri Connect</span><span>Made for a thriving farming community <b>♥</b></span></footer>
+    </section>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"></div>
+  <script src="app.js"></script>
+</body>
+</html>
